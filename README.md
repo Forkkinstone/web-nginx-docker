@@ -36,6 +36,9 @@ docker-compose up -d --build
 ![](screenshots/1.png)
 ![](screenshots/2.png)
 ![](screenshots/3.png)
+![](screenshots/4.png)
+![](screenshots/about_html.png)
+![](screenshots/3000.png)
 
 ✅ Результат
 Сервер в Docker успешно запущен, Nginx отдаёт мою HTML-страницу.
